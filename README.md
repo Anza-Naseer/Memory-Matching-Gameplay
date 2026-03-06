@@ -36,9 +36,3 @@ git clone https://github.com/yourusername/memory-matching-game.git
 Open index.html in your browser.
 
 Click a difficulty level to start playing.
-
-
-
-## 📌 License
-
-This project is open-source and free to use.
