@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Memory Matching Game </title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen">
+
+<h1>Anzola Memory Matching Game</h1>
+
+<p>Select Difficulty</p>
+
+<button class="difficulty" data-level="easy">Easy</button>
+<button class="difficulty" data-level="medium">Medium</button>
+<button class="difficulty" data-level="hard">Hard</button>
+
+</div>
+
+
+<!-- GAME AREA -->
+<div id="gameArea">
+
+<div id="gameHeader">
+<h2>Memory Game</h2>
+<p>Moves: <span id="moves">0</span></p>
+<p>Time: <span id="timer">0</span> sec</p>
+</div>
+
+<div id="gameBoard"></div>
+
+<div id="winMessage">
+<h2>🎉 You Win! 🎉</h2>
+<button id="restartBtn">Play Again</button>
+</div>
+
+</div>
+
+
+<audio id="matchSound" src="match.mp3"></audio>
+<audio id="wrongSound" src="wrong.mp3"></audio>
+<audio id="winSound" src="win.mp3"></audio>
+
+</body>
+</html>
