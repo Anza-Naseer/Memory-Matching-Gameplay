@@ -38,19 +38,6 @@ Open index.html in your browser.
 Click a difficulty level to start playing.
 
 
-## 🛠 Built With
-
-HTML5 – structure of the game
-
-CSS3 – animations, gradients, 3D flip effects
-
-jQuery – DOM manipulation, events, and animations
-
-Audio API – sound effects for match, wrong, and win
-
-
-## 👀 Screenshots
-
 
 ## 📌 License
 
